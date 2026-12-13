@@ -72,7 +72,7 @@ Tripo AI (VAST AI Research) is an AI 3D content platform that converts text, ima
 
 Everything profiled for Tripo AI is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/tripo-ai/](https://apis.io/providers/tripo-ai/)** — or go straight to one of the APIs or properties below.
 
-### APIs (9)
+### APIs (10)
 
 - [Tripo OpenAPI Task API](https://apis.io/apis/tripo-ai/openapi-task/) — Unified task API for all Tripo generative 3D operations. A single POST creates an asynchronous task keyed by task_type (text_to_model, image_to_model,…
 - [Tripo OpenAPI Upload API](https://apis.io/apis/tripo-ai/openapi-upload/) — Upload endpoint for source assets (reference images, multi-view image sets, base meshes) consumed by downstream tasks. Returns a handle that is passed into…
@@ -83,58 +83,90 @@ Everything profiled for Tripo AI is published on APIs.io rather than in this rep
 - [Tripo Blender Plugin](https://apis.io/apis/tripo-ai/blender-plugin/) — Official Blender extension that wraps the Tripo API so Blender users can generate, texture, refine, and import 3D models directly into a Blender scene from…
 - [Tripo ComfyUI Custom Nodes](https://apis.io/apis/tripo-ai/comfyui-nodes/) — Official ComfyUI custom node pack that exposes Tripo task types as composable nodes inside ComfyUI graphs for AI-driven 3D pipelines.
 - [TripoSR (Open Source)](https://apis.io/apis/tripo-ai/triposr/) — Open-source single-image 3D reconstruction model released by VAST AI Research in collaboration with Stability AI. Distributed as model weights and inference…
+- [Tripo AI API](https://apis.io/apis/tripo-ai/tripo-ai-api/) — Tripo AI API as documented publicly. Contract generated from the documentation by API Evangelist (2026-12-12); not the provider's own document.
 
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-#### Security (1)
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Tripo Ai Webhooks](https://apis.io/asyncapis/tripo-ai/tripo-ai-webhooks/)
+
+#### JSON Schema (2)
+
+The data models the API reads and writes.
+
+- [PostV3GenerationTextToModelRequest](https://apis.io/schemas/tripo-ai/tripo-ai-post-v3-generation-text-to-model-request/)
+- [PostV3GenerationTextToModelResponse](https://apis.io/schemas/tripo-ai/tripo-ai-post-v3-generation-text-to-model-response/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Tripo Ai Context](https://apis.io/jsonld/tripo-ai/tripo-ai-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Tripo AI API Rules](https://apis.io/rules/tripo-ai/tripo-ai-rules/)
+
+#### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Tripo Ai Domain Security](https://apis.io/security/tripo-ai/tripo-ai-domain-security/)
+- [Tripo AI Authentication](https://apis.io/security/tripo-ai/tripo-ai-authentication/)
+- [Tripo AI Domain Security](https://apis.io/security/tripo-ai/tripo-ai-domain-security/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Tripo Ai Plans Pricing](https://apis.io/plans/tripo-ai/tripo-ai-plans-pricing/)
+- [Tripo AI Plans Pricing](https://apis.io/plans/tripo-ai/tripo-ai-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Tripo Ai Rate Limits](https://apis.io/rate-limits/tripo-ai/tripo-ai-rate-limits/)
+- [Tripo AI Rate Limits](https://apis.io/rate-limits/tripo-ai/tripo-ai-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Tripo Ai Finops](https://apis.io/finops/tripo-ai/tripo-ai-finops/)
+- [Tripo AI Finops](https://apis.io/finops/tripo-ai/tripo-ai-finops/)
 
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
-- [Website](https://www.tripo3d.ai/)
+- [Website](https://www.tripo3d.ai)
 - [Documentation](https://platform.tripo3d.ai/docs)
+- [Getting started](https://developers.tripo3d.ai/en/docs/quick-start)
 - [Pricing](https://www.tripo3d.ai/pricing)
+- [Support](https://www.tripo3d.ai/help)
 - [Blog](https://www.tripo3d.ai/blog)
+- [Terms of service](https://www.tripo3d.ai/terms)
+- [Privacy policy](https://www.tripo3d.ai/privacy)
+- [Status](https://tripo3d.statuspage.io/)
 
 ## API Evangelist rating
 
-**Kin Score 16.1** — emerging · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 15.8** — emerging · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 66.1 |
+| Discoverability | 73.2 |
 | Contract quality | 0.0 |
 | Contract governance | 0.0 |
-| Operational transparency | 26.3 |
+| Operational transparency | 23.8 |
 | Developer ergonomics | 7.1 |
-| Access clarity | 28.9 |
+| Access clarity | 29.8 |
 
-**Agent readiness 0.6** — human-only
+**Agent readiness 1.7** — human-only
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -150,15 +182,22 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Event Surface Described | — |
 | Agent Skills | — |
 | Well Known Catalog | — |
-| Consent Identity | — |
+| Consent Identity | signal |
 | Agent Card | — |
 | Dry Run Mode | — |
 | Delegated Identity | — |
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 5.5** — AI & Biometrics
+**Regulatory alignment 0.0** — AI & Biometrics
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/tripo-ai/](https://apis.io/providers/tripo-ai/).
 
